@@ -30,12 +30,11 @@ As a particular case, one get the von Neumann theorem where
 
 We follow the proof of [Komiya (1988)][Komiya-1988].
 
-## Remark on implementation
+## Implemention notes
 
 * The essential part of the proof holds for a function
   `f : X → Y → β`, where `β` is a complete dense linear order.
-* We have written part of it for just a dense linear order,
-
+  We have written part of it for just a dense linear order.
 * On the other hand, if the theorem holds for such `β`,
   it must hold for any linear order, for the reason that
   any linear order embeds into a complete dense linear order.
